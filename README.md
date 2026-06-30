@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📄 OCR Text Extractor
+# OCR Text Extractor
 
 ### OCR-based Desktop Application built with Python
 
