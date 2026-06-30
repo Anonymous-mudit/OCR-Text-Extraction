@@ -214,6 +214,8 @@ This project helped me gain practical experience with:
 
 GitHub: https://github.com/Anonymous-mudit
 
+LinkedIn: https://www.linkedin.com/in/mudit-bhardwaj/ 
+
 ---
 
 <div align="center">
