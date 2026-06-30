@@ -1,20 +1,20 @@
 <div align="center">
 
-# 📄 Smart KYC Document Extraction System
+# 📄 OCR Text Extractor
 
-### Intelligent OCR-Based KYC Document Processing Platform
+### OCR-based Desktop Application built with Python
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Extract+Text+from+KYC+Documents;OCR+Powered+Document+Processing;Built+with+Python+%7C+Flask+%7C+EasyOCR" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Image+to+Text+Conversion;PDF+Text+Extraction;OCR+Powered+Desktop+Application" />
 </p>
 
-<p align="center">
+<p>
 
-<img src="https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python" />
-<img src="https://img.shields.io/badge/Flask-Web_Framework-black?style=flat-square&logo=flask" />
-<img src="https://img.shields.io/badge/OpenCV-Image_Processing-green?style=flat-square&logo=opencv" />
-<img src="https://img.shields.io/badge/EasyOCR-OCR-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" />
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Processing-red?style=flat-square&logo=opencv)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract-OCR-orange?style=flat-square)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-PDF-blueviolet?style=flat-square)
 
 </p>
 
@@ -24,99 +24,88 @@
 
 # Overview
 
-Smart KYC Document Extraction System is a document processing application designed to automate the extraction of information from identity documents.
+Enhanced Image & PDF to Text Converter is a desktop application developed using Python and Tkinter that extracts text from images and PDF documents using Optical Character Recognition (OCR).
 
-The system combines OCR and image preprocessing techniques to improve text recognition and present extracted information in a structured format. It is designed to simplify KYC verification workflows while providing an intuitive and responsive user experience.
+The application includes multiple image preprocessing techniques to improve OCR accuracy and provides an interactive graphical interface for configuring OCR settings, previewing processed images, and saving extracted text.
 
 ---
 
 # Features
 
-- Upload KYC documents
-- OCR-based text extraction
-- Automatic field detection
-- Image preprocessing
-- Structured output generation
-- Multi-document support
-- Responsive user interface
-- Fast document processing
+- Image to Text Conversion
+- PDF Text Extraction
+- Automatic Detection of Text-based and Scanned PDFs
+- Image Preprocessing
+- Contrast Enhancement
+- Sharpness Enhancement
+- Noise Removal
+- Binary Thresholding
+- Deskew Correction
+- OCR Language Selection
+- Adjustable Page Segmentation Modes
+- Processing Preview
+- Confidence Score Display
+- Save Extracted Text as TXT
+- Responsive Desktop Interface
 
 ---
 
-# Supported Documents
-
-- Aadhaar Card
-- PAN Card
-- Passport
-- Driving License
-- Voter ID
-- Other Government Identity Documents
-
----
-
-# Tech Stack
+# Technologies Used
 
 | Category | Technology |
 |-----------|------------|
 | Language | Python |
-| Backend | Flask |
-| OCR Engine | EasyOCR |
+| GUI | Tkinter |
+| OCR | Tesseract OCR |
 | Image Processing | OpenCV |
-| Frontend | HTML, CSS, JavaScript |
-| Styling | Bootstrap |
+| Image Library | Pillow |
+| PDF Processing | PyMuPDF |
+| PDF to Image | pdf2image |
+| Numerical Computing | NumPy |
 
 ---
 
-# Project Structure
+# OCR Workflow
 
 ```text
-project/
-│
-├── app.py
-├── static/
-├── templates/
-├── uploads/
-├── extracted_data/
-├── models/
-├── utils/
-├── config/
-└── requirements.txt
+Image / PDF
+      │
+      ▼
+Image Preprocessing
+      │
+      ├── Contrast Enhancement
+      ├── Sharpness Enhancement
+      ├── Denoising
+      ├── Thresholding
+      └── Deskew Correction
+      │
+      ▼
+Tesseract OCR
+      │
+      ▼
+Text Reconstruction
+      │
+      ▼
+Confidence Calculation
+      │
+      ▼
+Extracted Text Output
 ```
 
 ---
 
-# Getting Started
+# Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/Anonymous-mudit/smart-kyc-document-extraction.git
+git clone https://github.com/Anonymous-mudit/image-pdf-text-converter.git
 ```
 
-Navigate into the project
+Navigate to the project
 
 ```bash
-cd smart-kyc-document-extraction
-```
-
-Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate the environment
-
-Windows
-
-```bash
-venv\Scripts\activate
-```
-
-Linux / macOS
-
-```bash
-source venv/bin/activate
+cd image-pdf-text-converter
 ```
 
 Install dependencies
@@ -133,55 +122,89 @@ python app.py
 
 ---
 
-# Current Functionality
+# Supported File Formats
 
-- OCR document scanning
-- Automatic text extraction
+### Images
+
+- PNG
+- JPG
+- JPEG
+- BMP
+- TIFF
+- WebP
+
+### Documents
+
+- PDF
+
+---
+
+# OCR Configuration
+
+The application allows users to customize OCR settings including:
+
+- OCR Language
+- Page Segmentation Mode (PSM)
+- Contrast Enhancement
+- Sharpness Enhancement
+- Noise Removal
+- Binary Thresholding
+- Deskew Correction
+
+---
+
+# Project Structure
+
+```text
+project/
+│
+├── app.py
+├── requirements.txt
+├── uploads/
+├── output/
+├── assets/
+└── README.md
+```
+
+---
+
+# Current Capabilities
+
+- OCR for images
+- OCR for scanned PDFs
+- Direct extraction from text-based PDFs
 - Image preprocessing
-- KYC document upload
-- Structured document information
-- Responsive web interface
+- OCR confidence calculation
+- Multi-page PDF support
+- Save extracted text
+- GUI-based workflow
 
 ---
 
 # Future Improvements
 
-- Multi-language OCR
-- QR Code detection
-- Face verification
-- Signature detection
-- Document authenticity checks
-- PDF document support
 - Batch document processing
-- User authentication
-- Export extracted data to Excel and PDF
+- Export to DOCX and PDF
+- Multiple OCR engine support
+- Dark/Light theme
+- Searchable PDF generation
+- Table detection
+- Handwritten text recognition
+- Multi-language interface
 
 ---
 
 # Learning Outcomes
 
-This project helped me gain practical experience in:
+This project helped me gain practical experience with:
 
-- Optical Character Recognition (OCR)
+- Optical Character Recognition
 - Image preprocessing techniques
-- Flask web development
-- OpenCV integration
-- File handling
-- Data extraction workflows
-- Building responsive web applications
-
----
-
-# Built With
-
-- Python
-- Flask
-- OpenCV
-- EasyOCR
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
+- Desktop application development
+- PDF processing
+- Threading in Python
+- GUI development using Tkinter
+- Integrating third-party OCR libraries
 
 ---
 
@@ -189,19 +212,12 @@ This project helped me gain practical experience in:
 
 **Mudit Bhardwaj**
 
-GitHub:
-*https://github.com/Anonymous-mudit*
-
-LinkedIn:
-*https://www.linkedin.com/in/mudit-bhardwaj/*
-
-Portfolio:
-*(Coming Soon)*
+GitHub: https://github.com/Anonymous-mudit
 
 ---
 
 <div align="center">
 
-⭐ If you found this project useful, consider giving it a Star.
+If you found this project useful, consider giving it a ⭐
 
 </div>
